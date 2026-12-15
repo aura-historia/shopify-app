@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/aura-historia/shopify-app/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/aura-historia/shopify-app/ci.yml?branch=main&label=checks&style=flat-square" alt="Continuous integration" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-4a1520?style=flat-square" alt="MIT License" /></a>
-  <a href="./package.json"><img src="https://img.shields.io/badge/node-%E2%89%A522.18-170d0e?style=flat-square" alt="Node.js 22.18 or later" /></a>
+  <a href="./package.json"><img src="https://img.shields.io/badge/node-%E2%89%A522.19-170d0e?style=flat-square" alt="Node.js 22.19 or later" /></a>
   <a href="https://shopify.dev/docs/api/usage/versioning"><img src="https://img.shields.io/badge/Shopify_API-2026--10-7a5c30?style=flat-square" alt="Shopify API version 2026-10" /></a>
 </p>
 
@@ -256,7 +256,7 @@ This is a fresh release with no existing installations. Credential records requi
 
 ### Requirements
 
-- [Node.js](https://nodejs.org/) **22.18 or later**
+- [Node.js](https://nodejs.org/) **22.19 or later**
 - A Shopify Partner account and app credentials
 - A Cloudflare KV namespace for session storage
 - Aura Historia OAuth client ID and secret (confidential client)
@@ -614,7 +614,7 @@ npm run build
 | `npm run test` | Focused Node test suite |
 | `npm run build` | Production React Router build |
 
-GitHub Actions runs these checks across Node.js 22.18, 24.15, and 26.1 on pushes and pull requests. See [`.github/workflows/ci.yml`](./.github/workflows/ci.yml).
+GitHub Actions runs these checks across Node.js 22.19, 24.15, and 26.1 on pushes and pull requests. See [`.github/workflows/ci.yml`](./.github/workflows/ci.yml).
 
 ## Deployment
 

@@ -19,7 +19,7 @@
   },
   "type": "module",
   "engines": {
-    "node": ">=22.18"
+    "node": ">=22.19"
   },
   "dependencies": {
     "@react-router/dev": "^7.18.4",
