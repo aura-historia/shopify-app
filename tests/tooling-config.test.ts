@@ -66,7 +66,7 @@ describe("tooling configuration", () => {
   });
 
   it("keeps the Node engine compatible with current Shopify tooling", () => {
-    assert.equal(packageJson.engines.node, ">=22.18");
+    assert.equal(packageJson.engines.node, ">=22.19");
   });
 
   it("uses localhost mode for the default dev command", () => {

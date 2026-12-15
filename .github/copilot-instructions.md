@@ -72,7 +72,7 @@
 ## Tooling rules
 
 - Use Biome for linting.
-- Keep package and CI Node versions aligned with `package.json` engines (`>=22.18`).
+- Keep package and CI Node versions aligned with `package.json` engines (`>=22.19`).
 - Keep `npm run lint`, `npm run typecheck`, `npm run test`, and `npm run build` passing after meaningful changes.
 - Keep the GitHub Actions CI workflow current when changing project scripts or quality checks.
 
